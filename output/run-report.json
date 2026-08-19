@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-08-19T11:04:34.369407+00:00",
+  "duration_seconds": 164.95,
+  "catalogue_pages_fetched": 3,
+  "catalogue_pages_from_cache": 0,
+  "detail_pages_fetched": 60,
+  "detail_pages_from_cache": 0,
+  "book_urls_discovered": 60,
+  "valid_records": 60,
+  "invalid_records": 0,
+  "failed_pages": 0,
+  "failed_page_details": []
+}
